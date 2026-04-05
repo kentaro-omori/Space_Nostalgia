@@ -1,0 +1,5 @@
+build/
+*.hex
+*.lst
+*.map
+.claude/
